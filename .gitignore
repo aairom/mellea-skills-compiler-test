@@ -1,0 +1,53 @@
+# Environment
+.env
+*.env
+.env.*
+
+# Virtual environments — underscore-prefixed folders
+_*/
+_venv/
+_sources/
+_images/
+_docs/
+_cache/
+
+# Python virtual environment (project convention)
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Output (generated) — keep the folder, not the content
+output/*.json
+output/*.jsonl
+
+# IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Playwright MCP
+.playwright-mcp/
+
+# Logs
+*.log
+logs/
+
+# Compiled skill packages (local only, not committed to source)
+*_mellea/
+
+# Audit artefacts (generated)
+audit/
